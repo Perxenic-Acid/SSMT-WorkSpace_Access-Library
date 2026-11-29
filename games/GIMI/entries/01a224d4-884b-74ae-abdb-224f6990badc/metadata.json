@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "gamePreset": "GIMI",
+  "workspaceName": "开屏大门",
+  "description": null,
+  "uploadedAt": "2026-11-29T01:03:57.760Z",
+  "capturedAt": null,
+  "gameBuild": null,
+  "attribution": {
+    "mode": "custom",
+    "displayName": "Perxenic Acid"
+  },
+  "supersedes": null,
+  "workspaceAliases": [],
+  "generator": {
+    "name": "SSMT",
+    "version": "1.0.0",
+    "validatorVersion": 1
+  },
+  "lods": [
+    {
+      "name": "LOD0",
+      "drawIB": [
+        {
+          "hash": "485ee530",
+          "alias": "大门"
+        }
+      ],
+      "skipIB": [],
+      "vsCheck": []
+    }
+  ],
+  "fullData": {
+    "available": true,
+    "archiveVersion": 1,
+    "objectKey": "packages/sha256/9b/9b64e234a797bfdfc47ed0db3dd017adc73ea3a0d49010b768f2d372d46d937b.ssmtws",
+    "sha256": "9b64e234a797bfdfc47ed0db3dd017adc73ea3a0d49010b768f2d372d46d937b",
+    "size": 3972842,
+    "uncompressedSize": 3970597,
+    "fileCount": 33
+  },
+  "entryId": "01a224d4-884b-74ae-abdb-224f6990badc"
+}
