@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "gamePreset": "SRMI",
+  "workspaceName": "砂金",
+  "description": null,
+  "uploadedAt": "2026-11-29T08:23:21.425Z",
+  "capturedAt": null,
+  "gameBuild": null,
+  "attribution": {
+    "mode": "custom",
+    "displayName": "千恒"
+  },
+  "supersedes": null,
+  "workspaceAliases": [],
+  "generator": {
+    "name": "SSMT",
+    "version": "1.0.0",
+    "validatorVersion": 1
+  },
+  "lods": [
+    {
+      "name": "LOD2",
+      "drawIB": [
+        {
+          "hash": "def114e4",
+          "alias": "脸"
+        },
+        {
+          "hash": "59d6021b",
+          "alias": "头发"
+        },
+        {
+          "hash": "47afa256",
+          "alias": "身体"
+        }
+      ],
+      "skipIB": [],
+      "vsCheck": []
+    }
+  ],
+  "fullData": {
+    "available": true,
+    "archiveVersion": 1,
+    "objectKey": "packages/sha256/ef/efc9cc3e27fb041561931cac95aa9ed2d062e033d3df104870768633f0086b31.ssmtws",
+    "sha256": "efc9cc3e27fb041561931cac95aa9ed2d062e033d3df104870768633f0086b31",
+    "size": 230730531,
+    "uncompressedSize": 230735973,
+    "fileCount": 107
+  },
+  "entryId": "01a22666-d02a-7230-9fa1-3b60328d07bc"
+}
