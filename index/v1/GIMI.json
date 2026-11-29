@@ -1,8 +1,30 @@
 {
   "schemaVersion": 1,
   "gamePreset": "GIMI",
-  "generatedAt": "2026-11-24T20:26:23.152Z",
+  "generatedAt": "2026-11-29T01:04:18.074Z",
   "entries": [
+    {
+      "entryId": "01a224d4-884b-74ae-abdb-224f6990badc",
+      "workspaceName": "开屏大门",
+      "description": null,
+      "attribution": "Perxenic Acid",
+      "attributionVerified": false,
+      "uploadedAt": "2026-11-29T01:03:57.760Z",
+      "capturedAt": null,
+      "drawIB": [
+        "485ee530"
+      ],
+      "aliases": [
+        "大门"
+      ],
+      "metadataDownloadCount": 0,
+      "fullPackageDownloadCount": 0,
+      "fullDataAvailable": true,
+      "fullDataSize": 3972842,
+      "availability": "active",
+      "reviewState": "not_required",
+      "metadataPath": "games/GIMI/entries/01a224d4-884b-74ae-abdb-224f6990badc/metadata.json"
+    },
     {
       "entryId": "01a15424-4ebf-7380-9018-949a5682eb4d",
       "workspaceName": "莱茵多特 NPC",
