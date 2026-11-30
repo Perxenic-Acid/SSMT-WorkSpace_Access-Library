@@ -1,8 +1,32 @@
 {
   "schemaVersion": 1,
   "gamePreset": "SRMI",
-  "generatedAt": "2026-11-30T16:27:04.110Z",
+  "generatedAt": "2026-11-30T16:28:09.952Z",
   "entries": [
+    {
+      "entryId": "01a22d48-a123-71ea-96c1-86371a7a4eda",
+      "workspaceName": "xz",
+      "description": null,
+      "attribution": "anonymous",
+      "attributionVerified": false,
+      "uploadedAt": "2026-11-30T16:27:43.910Z",
+      "capturedAt": null,
+      "drawIB": [
+        "37268e80",
+        "7fd890ef",
+        "ad8e2702",
+        "e9404720",
+        "ed28d541"
+      ],
+      "aliases": [],
+      "metadataDownloadCount": 0,
+      "fullPackageDownloadCount": 0,
+      "fullDataAvailable": true,
+      "fullDataSize": 1629,
+      "availability": "active",
+      "reviewState": "not_required",
+      "metadataPath": "games/SRMI/entries/01a22d48-a123-71ea-96c1-86371a7a4eda/metadata.json"
+    },
     {
       "entryId": "01a22d47-9eec-7171-80c6-c03127b1a6c2",
       "workspaceName": "xz",
