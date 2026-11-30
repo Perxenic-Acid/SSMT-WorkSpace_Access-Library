@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "gamePreset": "SRMI",
+  "workspaceName": "xz",
+  "description": null,
+  "uploadedAt": "2026-11-30T16:27:43.910Z",
+  "capturedAt": null,
+  "gameBuild": null,
+  "attribution": {
+    "mode": "anonymous"
+  },
+  "supersedes": null,
+  "workspaceAliases": [],
+  "generator": {
+    "name": "SSMT",
+    "version": "1.0.0",
+    "validatorVersion": 1
+  },
+  "lods": [
+    {
+      "name": "LOD0",
+      "drawIB": [
+        {
+          "hash": "37268e80",
+          "alias": ""
+        },
+        {
+          "hash": "7fd890ef",
+          "alias": ""
+        },
+        {
+          "hash": "ad8e2702",
+          "alias": ""
+        },
+        {
+          "hash": "ed28d541",
+          "alias": ""
+        },
+        {
+          "hash": "e9404720",
+          "alias": ""
+        }
+      ],
+      "skipIB": [],
+      "vsCheck": []
+    }
+  ],
+  "fullData": {
+    "available": true,
+    "archiveVersion": 1,
+    "objectKey": "packages/sha256/c2/c23ae8096d3d3d4e2af4cb34a886afa0d67d9b5b6abab5b0ba18c32415128135.ssmtws",
+    "sha256": "c23ae8096d3d3d4e2af4cb34a886afa0d67d9b5b6abab5b0ba18c32415128135",
+    "size": 1629,
+    "uncompressedSize": 261,
+    "fileCount": 3
+  },
+  "entryId": "01a22d48-a123-71ea-96c1-86371a7a4eda"
+}
