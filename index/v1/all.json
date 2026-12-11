@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "gamePreset": "all",
-  "generatedAt": "2026-12-06T01:40:03.959Z",
+  "generatedAt": "2026-12-11T11:12:02.774Z",
   "entries": [
     {
       "entryId": "01a22d48-a123-71ea-96c1-86371a7a4eda",
@@ -72,7 +72,7 @@
         "身体"
       ],
       "metadataDownloadCount": 0,
-      "fullPackageDownloadCount": 1,
+      "fullPackageDownloadCount": 2,
       "fullDataAvailable": true,
       "fullDataSize": 230730531,
       "availability": "active",
