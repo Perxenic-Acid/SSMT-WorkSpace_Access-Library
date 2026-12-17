@@ -1,8 +1,46 @@
 {
   "schemaVersion": 1,
   "gamePreset": "GIMI",
-  "generatedAt": "2026-12-11T11:12:02.774Z",
+  "generatedAt": "2026-12-17T08:23:41.581Z",
   "entries": [
+    {
+      "entryId": "01a28318-631d-76aa-bc2c-94341660e143",
+      "workspaceName": "阿斯莫代",
+      "description": null,
+      "attribution": "anonymous",
+      "attributionVerified": false,
+      "uploadedAt": "2026-12-17T08:22:22.906Z",
+      "capturedAt": null,
+      "drawIB": [
+        "429d440c",
+        "72f794a2",
+        "940b8c6e",
+        "a95f65da",
+        "acd9db43",
+        "b84a694b",
+        "e3f091ee",
+        "e894ab7e",
+        "ea78f58c"
+      ],
+      "aliases": [
+        "bangs",
+        "body",
+        "brow",
+        "eyes",
+        "hair",
+        "hair2",
+        "hand",
+        "mouth",
+        "pupil"
+      ],
+      "metadataDownloadCount": 0,
+      "fullPackageDownloadCount": 0,
+      "fullDataAvailable": true,
+      "fullDataSize": 174420281,
+      "availability": "active",
+      "reviewState": "not_required",
+      "metadataPath": "games/GIMI/entries/01a28318-631d-76aa-bc2c-94341660e143/metadata.json"
+    },
     {
       "entryId": "01a224d4-884b-74ae-abdb-224f6990badc",
       "workspaceName": "开屏大门",
