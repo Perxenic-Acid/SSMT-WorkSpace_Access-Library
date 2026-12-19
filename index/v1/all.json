@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "gamePreset": "all",
-  "generatedAt": "2026-12-17T08:23:41.581Z",
+  "generatedAt": "2026-12-19T11:10:04.509Z",
   "entries": [
     {
       "entryId": "01a28318-631d-76aa-bc2c-94341660e143",
@@ -34,7 +34,7 @@
         "pupil"
       ],
       "metadataDownloadCount": 0,
-      "fullPackageDownloadCount": 0,
+      "fullPackageDownloadCount": 1,
       "fullDataAvailable": true,
       "fullDataSize": 174420281,
       "availability": "active",
