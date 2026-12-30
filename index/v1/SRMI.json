@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "gamePreset": "SRMI",
-  "generatedAt": "2026-12-19T11:10:04.509Z",
+  "generatedAt": "2026-12-30T21:02:33.532Z",
   "entries": [
     {
       "entryId": "01a22d48-a123-71ea-96c1-86371a7a4eda",
@@ -44,7 +44,7 @@
       ],
       "aliases": [],
       "metadataDownloadCount": 0,
-      "fullPackageDownloadCount": 0,
+      "fullPackageDownloadCount": 1,
       "fullDataAvailable": true,
       "fullDataSize": 1629,
       "availability": "active",
